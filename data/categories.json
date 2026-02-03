@@ -1,0 +1,10 @@
+{
+  "categories": [
+    { "id": "day1", "name": "day1_求職" },
+    { "id": "day2", "name": "day2_規則&法律" },
+    { "id": "day3", "name": "day3_日常工作" },
+    { "id": "day4", "name": "day4_工作規範與態度" },
+    { "id": "day7", "name": "day7_市場調查" },
+    { "id": "day8", "name": "day8_廣告&行銷" }
+  ]
+}

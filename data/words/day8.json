@@ -1,0 +1,149 @@
+{
+  "categoryId": "day8",
+  "words": [
+    { "id": "w268", "en": "Advertisement", "zh": "廣告", "pos": "n.", "categoryId": "day8" },
+    {
+      "id": "w269",
+      "en": "Marginal",
+      "zh": "微小的; 邊緣的",
+      "pos": "adj.",
+      "synonyms": ["approximate (接近的, 大約的)"],
+      "categoryId": "day8"
+    },
+    { "id": "w270", "en": "Customer", "zh": "顧客", "pos": "n.", "categoryId": "day8" },
+    {
+      "id": "w271",
+      "en": "Influence",
+      "zh": "影響",
+      "pos": "v. / n.",
+      "note": "常見搭配：have an influence on (對～有影響)",
+      "categoryId": "day8"
+    },
+    {
+      "id": "w272",
+      "en": "Instantly",
+      "zh": "立即, 馬上",
+      "pos": "adv.",
+      "synonyms": ["urgently (緊急地)", "hastily (匆忙地)"],
+      "categoryId": "day8"
+    },
+    { "id": "w273", "en": "Creative", "zh": "創造性的, 有創意的", "pos": "adj.", "categoryId": "day8" },
+    { "id": "w274", "en": "Aggressively", "zh": "積極地", "pos": "adv.", "categoryId": "day8" },
+    {
+      "id": "w275",
+      "en": "Aim",
+      "zh": "以～為目標 (v.)；目標, 目的 (n.)",
+      "pos": "v. / n.",
+      "note": "常見搭配：aimed at (以～為目標)",
+      "categoryId": "day8"
+    },
+    { "id": "w276", "en": "Strategy", "zh": "策略, 戰略", "pos": "n.", "categoryId": "day8" },
+    { "id": "w277", "en": "Indicate", "zh": "指出, 顯示", "pos": "v.", "categoryId": "day8" },
+    { "id": "w278", "en": "Attract", "zh": "吸引, 引起 (興趣等)", "pos": "v.", "categoryId": "day8" },
+    { "id": "w279", "en": "Experience", "zh": "經驗, 體驗", "pos": "n. / v.", "categoryId": "day8" },
+    { "id": "w280", "en": "Analyze", "zh": "分析", "pos": "v.", "categoryId": "day8" },
+    { "id": "w281", "en": "Introduce", "zh": "介紹; 發表 (商品)", "pos": "v.", "categoryId": "day8" },
+    {
+      "id": "w282",
+      "en": "Advise",
+      "zh": "勸告, 建議",
+      "pos": "v.",
+      "note": "常見搭配：advise A to do",
+      "categoryId": "day8"
+    },
+    { "id": "w283", "en": "Subscribe", "zh": "訂閱", "pos": "v.", "categoryId": "day8" },
+    { "id": "w284", "en": "Absence", "zh": "不在, 缺少, 缺席", "pos": "n.", "categoryId": "day8" },
+    {
+      "id": "w285",
+      "en": "Means",
+      "zh": "方法, 手段",
+      "pos": "n.",
+      "note": "常見搭配：by means of (藉由～)",
+      "categoryId": "day8"
+    },
+    { "id": "w286", "en": "Prefer", "zh": "(和其他相比) 更喜歡, 偏好", "pos": "v.", "categoryId": "day8" },
+    {
+      "id": "w287",
+      "en": "Advantage",
+      "zh": "優點, 優勢",
+      "pos": "n.",
+      "note": "常見搭配：take advantage of (利用～)",
+      "categoryId": "day8"
+    },
+    {
+      "id": "w288",
+      "en": "Forward",
+      "zh": "向前 (adv.)；轉交, 轉寄 (v.)",
+      "pos": "adv. / v.",
+      "categoryId": "day8"
+    },
+    { "id": "w289", "en": "Contemporary", "zh": "同時代的; 當代的, 現代的", "pos": "adj.", "categoryId": "day8" },
+    { "id": "w290", "en": "Discussion", "zh": "討論, 議論", "pos": "n.", "categoryId": "day8" },
+    { "id": "w291", "en": "Initial", "zh": "開始的; 最初的", "pos": "adj.", "categoryId": "day8" },
+    { "id": "w292", "en": "Steadily", "zh": "平穩地, 穩定地", "pos": "adv.", "categoryId": "day8" },
+    {
+      "id": "w293",
+      "en": "Necessarily",
+      "zh": "必然",
+      "pos": "adv.",
+      "note": "常見搭配：not necessarily (不必然, 不一定)",
+      "categoryId": "day8"
+    },
+    { "id": "w294", "en": "Resolve", "zh": "解決 (問題等)", "pos": "v.", "categoryId": "day8" },
+    { "id": "w295", "en": "Detect", "zh": "察覺, 發現", "pos": "v.", "categoryId": "day8" },
+    { "id": "w296", "en": "Intensify", "zh": "強化, 增強", "pos": "v.", "categoryId": "day8" },
+    { "id": "w297", "en": "Favorably", "zh": "善意地; 順利地", "pos": "adv.", "categoryId": "day8" },
+    {
+      "id": "w298",
+      "en": "Cover",
+      "zh": "包含; 支付; 覆蓋",
+      "pos": "v.",
+      "note": "(報導新聞時) 可替換為 report on",
+      "categoryId": "day8"
+    },
+    {
+      "id": "w299",
+      "en": "Less",
+      "zh": "較少, 較小的",
+      "pos": "adj.",
+      "note": "混淆字：lesser (次要的, 價值較低的)",
+      "categoryId": "day8"
+    },
+    {
+      "id": "w300",
+      "en": "Majority",
+      "zh": "大部分, 大多數",
+      "pos": "n.",
+      "note": "常見搭配：the majority of...",
+      "categoryId": "day8"
+    },
+    { "id": "w301", "en": "Adopt", "zh": "採納", "pos": "v.", "categoryId": "day8" },
+    { "id": "w302", "en": "Largely", "zh": "大部分, 主要", "pos": "adv.", "categoryId": "day8" },
+    { "id": "w303", "en": "Disregard", "zh": "不理會, 忽視", "pos": "v.", "categoryId": "day8" },
+    {
+      "id": "w304",
+      "en": "Effort",
+      "zh": "努力",
+      "pos": "n.",
+      "note": "常見搭配：in an effort to do (為了努力做到～)",
+      "categoryId": "day8"
+    },
+    {
+      "id": "w305",
+      "en": "Incentive",
+      "zh": "誘因; 獎金",
+      "pos": "n.",
+      "related": ["budget (預算)", "earning (所得, 收入)"],
+      "categoryId": "day8"
+    },
+    {
+      "id": "w306",
+      "en": "Need",
+      "zh": "需要; 需求 (n.)；需要 (做～) (v.)",
+      "pos": "n. / v.",
+      "note": "常見搭配：in need of (需要～), meet one's needs (符合～的需求)",
+      "categoryId": "day8"
+    },
+    { "id": "w307", "en": "Mastermind", "zh": "(計畫等的) 策劃者", "pos": "n.", "categoryId": "day8" }
+  ]
+}

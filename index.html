@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>多益單字記憶</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- 類別選擇畫面 -->
+    <section id="view-categories" class="view">
+      <header class="header">
+        <h1>多益單字記憶</h1>
+        <p class="subtitle">選擇類別開始練習</p>
+      </header>
+      <div id="category-list" class="category-list"></div>
+    </section>
+
+    <!-- 卡牌練習畫面 -->
+    <section id="view-study" class="view hidden">
+      <header class="header compact">
+        <button type="button" id="btn-back" class="btn-icon" aria-label="返回">←</button>
+        <div class="header-info">
+          <span id="category-name" class="category-name"></span>
+          <span id="round-info" class="round-info">第 1 輪</span>
+        </div>
+        <div class="progress-text">
+          <span id="progress-text">0 / 0</span>
+        </div>
+      </header>
+
+      <div id="card-container" class="card-container">
+        <div id="card" class="card" tabindex="0">
+          <div class="card-inner">
+            <div class="card-face card-front">
+              <p id="card-en" class="card-word"></p>
+              <p id="card-pos" class="card-pos"></p>
+              <p class="card-hint">點擊翻面看中文</p>
+            </div>
+            <div class="card-face card-back">
+              <p id="card-zh" class="card-meaning"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="swipe-hint">
+        <span class="hint-left">← 忘記</span>
+        <span class="hint-right">記得 →</span>
+      </div>
+
+      <div class="actions">
+        <button type="button" id="btn-forget" class="btn-action btn-forget">忘記</button>
+        <button type="button" id="btn-remember" class="btn-action btn-remember">記得</button>
+      </div>
+    </section>
+
+    <!-- 本輪結束 / 可進入下一輪或 Reset -->
+    <section id="view-round-end" class="view hidden">
+      <div class="round-end-box">
+        <h2 id="round-end-title">本輪結束</h2>
+        <p id="round-end-message" class="round-end-message"></p>
+        <div class="round-end-stats">
+          <p>已記得：<span id="stat-remembered">0</span></p>
+          <p>待複習：<span id="stat-second">0</span></p>
+        </div>
+        <div class="round-end-actions">
+          <button type="button" id="btn-next-round" class="btn-primary hidden">下一輪複習</button>
+          <button type="button" id="btn-reset" class="btn-primary">重新開始</button>
+          <button type="button" id="btn-back-to-categories" class="btn-secondary">回類別</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

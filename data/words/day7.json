@@ -1,0 +1,42 @@
+{
+  "categoryId": "day7",
+  "words": [
+    { "id": "w237", "en": "Survey", "zh": "調查, 意見調查", "pos": "n.", "categoryId": "day7" },
+    { "id": "w238", "en": "Analysis", "zh": "分析", "pos": "n.", "categoryId": "day7" },
+    { "id": "w239", "en": "Respondent", "zh": "回答者, 受訪者", "pos": "n.", "categoryId": "day7" },
+    { "id": "w240", "en": "Monopoly", "zh": "(商品的) 獨占, 壟斷", "pos": "n.", "categoryId": "day7" },
+    { "id": "w241", "en": "Competition", "zh": "競爭", "pos": "n.", "categoryId": "day7" },
+    { "id": "w242", "en": "Consistently", "zh": "一貫地, 始終如一地", "pos": "adv.", "categoryId": "day7" },
+    { "id": "w243", "en": "Demand", "zh": "需求 (n.), 要求 (v.)", "pos": "n. / v.", "categoryId": "day7" },
+    { "id": "w244", "en": "Do one's utmost", "zh": "盡～全力", "pos": "phr.", "categoryId": "day7" },
+    { "id": "w245", "en": "Expand", "zh": "擴張, 擴大", "pos": "v.", "categoryId": "day7" },
+    { "id": "w246", "en": "Advanced", "zh": "高階的; 先進的", "pos": "adj.", "categoryId": "day7" },
+    { "id": "w247", "en": "Postpone", "zh": "使延期, 延後", "pos": "v.", "categoryId": "day7" },
+    { "id": "w248", "en": "Additional", "zh": "額外的, 附加的", "pos": "adj.", "categoryId": "day7" },
+    { "id": "w249", "en": "Appreciate", "zh": "感謝; 賞識; 欣賞", "pos": "v.", "categoryId": "day7" },
+    { "id": "w250", "en": "Demonstration", "zh": "證明; 說明, 示範操作", "pos": "n.", "categoryId": "day7" },
+    { "id": "w251", "en": "Buy", "zh": "買, 購買", "pos": "v.", "categoryId": "day7" },
+    { "id": "w252", "en": "Examine", "zh": "檢視; 審問", "pos": "v.", "categoryId": "day7" },
+    {
+      "id": "w253",
+      "en": "Effective",
+      "zh": "有效的; (法律等) 生效的, 已實行的",
+      "pos": "adj.",
+      "categoryId": "day7"
+    },
+    { "id": "w254", "en": "Like", "zh": "喜歡", "pos": "v.", "categoryId": "day7" },
+    { "id": "w255", "en": "Especially", "zh": "尤其, 特別", "pos": "adv.", "categoryId": "day7" },
+    { "id": "w256", "en": "Closely", "zh": "仔細地; 密切地", "pos": "adv.", "categoryId": "day7" },
+    { "id": "w257", "en": "Reserve", "zh": "預約, 保留; 保存", "pos": "v.", "categoryId": "day7" },
+    { "id": "w258", "en": "Cooperate", "zh": "協力, 合作", "pos": "v.", "categoryId": "day7" },
+    { "id": "w259", "en": "Very", "zh": "非常, 很", "pos": "adv.", "categoryId": "day7" },
+    { "id": "w260", "en": "Consecutive", "zh": "連續的", "pos": "adj.", "categoryId": "day7" },
+    { "id": "w261", "en": "Expectation", "zh": "預期, 期待", "pos": "n.", "categoryId": "day7" },
+    { "id": "w262", "en": "Publicize", "zh": "公布; 宣傳", "pos": "v.", "categoryId": "day7" },
+    { "id": "w263", "en": "Raise", "zh": "提高, 增加; 提出 (疑問)", "pos": "v.", "categoryId": "day7" },
+    { "id": "w264", "en": "Extremely", "zh": "極度地, 非常", "pos": "adv.", "categoryId": "day7" },
+    { "id": "w265", "en": "Affect", "zh": "影響; 產生不好的作用", "pos": "v.", "categoryId": "day7" },
+    { "id": "w266", "en": "Target", "zh": "目標 (n.), 以～為目標 (v.)", "pos": "n. / v.", "categoryId": "day7" },
+    { "id": "w267", "en": "Campaign", "zh": "宣傳活動; 競選活動", "pos": "n.", "categoryId": "day7" }
+  ]
+}
